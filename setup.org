@@ -1,0 +1,15 @@
+* Setup on Amazon ec2. TODO.
+
+* Setup on bros.ml.cmu.edu
+
+Bros is a private cluster at cmu. If you are a member of Alex Smola's group, send an email to help@cs.cmu.edu and cc Alex for creating an account there. You need to provide your SCS account. If you don't have one, apply a cluster only [[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][account]].
+
+Both gcc-4.8.1 and dependent third party libraries are available at =/home/pserver=. You can use them by adding the following lines into =~/.bashrc=
+
+#+BEGIN_SRC
+module load pserver-modules
+module load gcc4.9
+module load third-lib
+#+END_SRC
+
+
