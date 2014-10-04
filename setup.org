@@ -6,7 +6,7 @@ TODO
 Bros is a private cluster at cmu. If you are a member of Alex Smola's group,
 send an email to help@cs.cmu.edu and cc Alex for creating an account there. You
 need to provide your SCS account. If you don't have one, apply a cluster only
-[[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][account]].
+account [[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][here]].
 
 Both gcc-4.8.1 and dependent third party libraries are available at
 =/home/pserver=. You can use them by adding the following lines into =~/.bashrc=
@@ -29,3 +29,5 @@ ln -s /home/pserver/third_party /your/parameter/server/dir/third_party
 #+END_SRC
 
 Then you can compile the codes using 8 threads: =make -j8=
+
+You may want to explore the test data under =/home/pserver/data=.
