@@ -1,10 +1,15 @@
-* Setup on Amazon ec2. TODO.
+* Setup on Amazon ec2.
+TODO
 
 * Setup on bros.ml.cmu.edu
 
-Bros is a private cluster at cmu. If you are a member of Alex Smola's group, send an email to help@cs.cmu.edu and cc Alex for creating an account there. You need to provide your SCS account. If you don't have one, apply a cluster only [[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][account]].
+Bros is a private cluster at cmu. If you are a member of Alex Smola's group,
+send an email to help@cs.cmu.edu and cc Alex for creating an account there. You
+need to provide your SCS account. If you don't have one, apply a cluster only
+[[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][account]].
 
-Both gcc-4.8.1 and dependent third party libraries are available at =/home/pserver=. You can use them by adding the following lines into =~/.bashrc=
+Both gcc-4.8.1 and dependent third party libraries are available at
+=/home/pserver=. You can use them by adding the following lines into =~/.bashrc=
 
 #+BEGIN_SRC
 module load pserver-modules
@@ -13,3 +18,14 @@ module load third-lib
 #+END_SRC
 
 
+The recent codes of the parameter server are available at [[https://github.com/mli/parameter_server][github]]. Fork it to
+your own github account, and then clone it to your favorite place at bros. If
+you are not familiar with git, you can find information at [[https://help.github.com/][help.github.com]].
+
+Next you can link the dependent libraries if you don't want to build them:
+
+#+BEGIN_SRC
+ln -s /home/pserver/third_party /your/parameter/server/dir/third_party
+#+END_SRC
+
+Then you can compile the codes using 8 threads: =make -j8=
