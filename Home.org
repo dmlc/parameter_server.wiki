@@ -2,18 +2,17 @@
 
 ** Primary concepts
 - The parameter server architecture ([[Arch]])
-- Shared parameters
-- Flexible consistency models
-- User-defined filters
+- Shared parameters ([[Parameter]])
+- Flexible consistency models ([[Consistency]])
+- User-defined filters ([[Filter]])
 
 ** How to use
-- Setup
+- [[Setup]]
 - Linear methods (sparse logistic regression, ...)
 - Deep neural network (deep convolution neural network, ...)
 
 ** Development
-- Class organization
-- Data flow
+- [[Code]] Static: overview of major classes. Dynamic: the data flow of a =push= operation and the thread model.
 
 ** Further reading
 - OSDI'14 paper ([[http://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf][pdf]])
