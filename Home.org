@@ -1,7 +1,7 @@
 * Parameter Server Documents
 
 ** Primary concepts
-- The parameter server architecture ([[Arch.org][Arch]])
+- The parameter server architecture ([[Arch]])
 - Shared parameters
 - Flexible consistency models
 - User-defined filters
