@@ -1,10 +1,15 @@
-* Setup on Amazon ec2.
-TODO
+* Setup the parameter server 
+** Build from sources
 
-* Setup on bros.ml.cmu.edu
+** Docker images
+There are several available docker images, such as [[https://registry.hub.docker.com/u/qicongc/ps/]]  
 
-Bros is a private cluster at cmu. If you are a member of Alex Smola's group,
-send an email to help@cs.cmu.edu and cc Alex for creating an account there. You
+** Setup on Amazon ec2.
+
+** Setup on bros.ml.cmu.edu
+
+Bros is a private cluster at cmu. 
+Send an email to help@cs.cmu.edu and cc Alex Smola for creating an account here. You
 need to provide your SCS account. If you don't have one, apply a cluster only
 account [[http://www.cs.cmu.edu/~help/downloads/accounts_passwords/Cluster-only_App.pdf][here]].
 
@@ -16,7 +21,6 @@ module load pserver-modules
 module load gcc4.9
 module load third-lib
 #+END_SRC
-
 
 The recent codes of the parameter server are available at [[https://github.com/mli/parameter_server][github]]. Fork it to
 your own github account, and then clone it to your favorite place at bros. If
