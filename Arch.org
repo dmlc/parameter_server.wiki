@@ -3,7 +3,7 @@
 Parameter server nodes are grouped into a server group and
 one or several worker groups.
 
-[[file:./arch.png]]
+[[file:arch.png]]
 
 A server node in the server group
 maintains a partition of the globally shared parameters. Server nodes
