@@ -1,0 +1,18 @@
+* Parameter Server Documents
+
+** Primary concepts
+- The parameter server architecture ([[Arch.org][Arch]])
+- Shared parameters
+- Flexible consistency models
+- User-defined filters
+
+** How to use
+- Setup
+- Linear methods such as sparse logistic regression
+- Deep neural network
+** Development
+- Class organization
+- Workflow
+
+** Further reading
+- OSDI'14 paper ([[http://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf][pdf]])
