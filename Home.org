@@ -8,11 +8,12 @@
 
 ** How to use
 - Setup
-- Linear methods such as sparse logistic regression
-- Deep neural network
+- Linear methods (sparse logistic regression, ...)
+- Deep neural network (deep convolution neural network, ...)
+
 ** Development
 - Class organization
-- Workflow
+- Data flow
 
 ** Further reading
 - OSDI'14 paper ([[http://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf][pdf]])
